@@ -13,7 +13,8 @@ The plugin currently provides:
 - ind-atlas-datasets: centrally produced MC sample discovery with AMI
   metadata and provenance checks, plus executable PMG job-options verification.
 - `run-atlas-simulation`: campaign-matched Athena release selection, local detector
-  simulation from EVNT, and optional digitization and reconstruction.
+  simulation from existing EVNT or a DSID-based generation recipe, and optional
+  digitization and reconstruction.
 
 The workspace is intentionally organized as one plugin with multiple focused
 skills. Additional analysis stages will be added only after their guidance has

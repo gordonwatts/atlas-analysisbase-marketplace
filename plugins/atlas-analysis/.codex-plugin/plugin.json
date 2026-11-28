@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "ATLAS Analysis",
     "shortDescription": "Build and run CERN ATLAS analyses.",
-    "longDescription": "Provides ATLAS skills for AnalysisBase work areas, MC dataset discovery, specification-driven data-source mapping with ServiceX evidence, and campaign-matched local detector simulation.",
+    "longDescription": "Provides ATLAS skills for AnalysisBase work areas, MC dataset discovery, specification-driven data-source mapping with ServiceX evidence, and campaign-matched local detector simulation with optional DSID-based event generation.",
     "developerName": "Local developer",
     "category": "Developer Tools",
     "capabilities": [

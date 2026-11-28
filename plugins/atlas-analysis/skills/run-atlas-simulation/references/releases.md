@@ -11,6 +11,7 @@
 
 | Stage | Typical local transform | File handoff |
 | --- | --- | --- |
+| Event generation when requested | `Gen_tf.py` | Job options and any recipe-required generator inputs to EVNT |
 | Simulation | `Sim_tf.py` | EVNT to HITS |
 | Signal-only digitization | `Digi_tf.py` | HITS to RDO |
 | Reconstruction from RDO | `Reco_tf.py` | RDO to ESD and/or AOD |
