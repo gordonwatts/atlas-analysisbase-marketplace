@@ -1,7 +1,7 @@
 {
   "name": "atlas-analysis",
   "version": "0.1.0",
-  "description": "CERN ATLAS AnalysisBase, dataset discovery, and ServiceX-verified extraction maps.",
+  "description": "CERN ATLAS AnalysisBase, dataset discovery, ServiceX-verified extraction maps, and local detector simulation.",
   "author": {
     "name": "Local developer"
   },
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "ATLAS Analysis",
     "shortDescription": "Build and run CERN ATLAS analyses.",
-    "longDescription": "Provides ATLAS skills for AnalysisBase work areas, MC dataset discovery, and specification-driven data-source mapping with ServiceX evidence.",
+    "longDescription": "Provides ATLAS skills for AnalysisBase work areas, MC dataset discovery, specification-driven data-source mapping with ServiceX evidence, and campaign-matched local detector simulation with optional DSID-based event generation.",
     "developerName": "Local developer",
     "category": "Developer Tools",
     "capabilities": [

@@ -12,6 +12,9 @@ The plugin currently provides:
   ServiceX verification, scoped evidence, richer-format gaps and explicit backups.
 - ind-atlas-datasets: centrally produced MC sample discovery with AMI
   metadata and provenance checks, plus executable PMG job-options verification.
+- `run-atlas-simulation`: campaign-matched Athena release selection, local detector
+  simulation from existing EVNT or a DSID-based generation recipe, and optional
+  digitization and reconstruction.
 
 The workspace is intentionally organized as one plugin with multiple focused
 skills. Additional analysis stages will be added only after their guidance has
@@ -27,7 +30,8 @@ plugins/atlas-analysis/
 └── skills/
     ├── analysis-base/
     ├── find-atlas-datasets/
-    └── analysis-data-sources/
+    ├── analysis-data-sources/
+    └── run-atlas-simulation/
 ```
 
 ## Use locally in Codex
